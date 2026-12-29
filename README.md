@@ -10,6 +10,14 @@ O ParkSmart mostra o estado de cada vaga de um estacionamento no momento em que 
 
 </div>
 
+<h3 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/joaopeccanha18/parksmart-demo/main/imagens/titulo-entrar-escuro.svg" /><img src="./imagens/titulo-entrar-claro.svg" alt="Como entrar" /></picture></h3>
+
+<div align="center">
+
+O ParkSmart roda localmente, num computador ligado aos sensores, e não tem endereço público.<br/>As telas e a maquete abaixo mostram o sistema a funcionar.
+
+</div>
+
 <h3 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/joaopeccanha18/parksmart-demo/main/imagens/titulo-funcoes-escuro.svg" /><img src="./imagens/titulo-funcoes-claro.svg" alt="O que faz" /></picture></h3>
 
 <div align="center">
